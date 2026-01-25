@@ -39,7 +39,11 @@ private String petStorePhone;
 	private Set<Customer> customers = new HashSet<Customer>();
 	
 	@OneToMany(mappedBy = "petStore", cascade = CascadeType.ALL, orphanRemoval = true)
+	@EqualsAndHashCode.Exclude
+	@ToString.Exclude
 	private Set<Employee> employees = new HashSet<Employee>();
+
+	
 
 	
 }

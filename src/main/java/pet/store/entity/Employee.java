@@ -1,8 +1,5 @@
 package pet.store.entity;
 
-import java.util.HashSet;
-import java.util.Set;
-
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -24,5 +21,5 @@ private String employeePhone;
 private String employeeJobTitle;
 @ManyToOne(cascade = CascadeType.ALL)
 @JoinColumn(name = "pet_store_id")
-	private Set<PetStore> petStore = new HashSet<PetStore>();
+	private PetStore petStore;
 }
